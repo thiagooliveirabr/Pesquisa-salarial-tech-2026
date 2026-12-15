@@ -4,7 +4,8 @@
 
 Pesquisa salarial aberta e gratuita do mercado de tecnologia brasileiro, construída com dados públicos oficiais (Novo CAGED), ciência de dados e machine learning. O formato é o das pesquisas de consultoria, mas com dados reais, código aberto e metodologia transparente.
 
-🔗 **Acesse o site:** COLE_AQUI_O_LINK_DO_SITE
+🔗 **Acesse o site:** https://pesquisa-salarial-tech-2026.streamlit.app
+
 📓 **Notebook com a análise completa:** [Kaggle](https://www.kaggle.com/code/thiagodoliv/termometro-salarial)
 
 ---
